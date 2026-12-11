@@ -8,7 +8,6 @@ It is accessible online at <https://github.com/Malix-Labs/Template#readme>
 1. [ ] [Create a repository from this template](https://docs.github.com/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template#creating-a-repository-from-a-template)
 2. [ ] Search "`github.com/<USERNAME>/<REPOSITORY>`" and replace all "`<USERNAME>`" by the User/Organization name and "`<REPOSITORY>`" by the Repository name
 3. [ ] Copy all [this repository GitHub Settings](https://github.com/Malix-Labs/Template#github-settings)
-4. [ ] Copy all [this repository GitHub Labels](https://github.com/Malix-Labs/Template#github-labels)
 
 ## Features
 
@@ -60,15 +59,26 @@ Deployments are meant to be executed from a pipeline (preferably GitHub Workflow
 | Tag    | Semantic Versioning - Constructive | Active | <ul><li>Repository admin _(Role)_</li><li>Maintainer _(Role)_</li><li>Dependabot _(App • github)_</li></ul>                                                              | <ul><li>+ `v[0-9]*`</li></ul>                                         | <ul><li>Restrict creations</li><li>Restrict updates</li><li>Require deployments to succeed</li><li>Require signatures</li></ul>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | [File](</.github/Rulesets/Semantic Versioning - Constructive.json>) |
 | Tag    | Semantic Versioning - Destructive  | Active | <ul><li>Repository admin _(Role)_</li></ul>                                                                                                                              | <ul><li>+ `v[0-9]*`</li></ul>                                         | <ul><li>Restrict deletions</li><li>Block force pushes</li></ul>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | [File](</.github/Rulesets/Semantic Versioning - Destructive.json>)  |
 
-### [GitHub Labels](https://docs.github.com/issues/using-labels-and-milestones-to-track-work/managing-labels)
+### [GitHub Issue Types](https://docs.github.com/issues/tracking-your-work-with-issues/using-issues/managing-issue-types-in-an-organization)
 
-| Name        | Description | Color   |
-| ----------- | ----------- | ------- |
-| Feature     |             | #00FF00 |
-| Enhancement |             | #00FFFF |
-| Fix         |             | #FF8000 |
-| Update      |             | #FFFF00 |
-| Deprecation |             | #FF0000 |
+Configured at the account/organization level:
+
+| Name | Description | Color |
+| --- | --- | --- |
+| Bug | Undesirable Behavior | Orange |
+| Feature | New Functionality | Green |
+| Update | | Yellow |
+| Enhancement | Work on Existing Functionality | Blue |
+| Deprecation | | Red |
+
+### GitHub Issue Fields
+
+Configured at the account/organization level (Public, Single Select, pinned to all issue types):
+
+| Field | Options |
+| --- | --- |
+| Effort | Extreme, Hard, Medium, Easy, Trivial |
+| Priority | Urgent, High, Medium, Low, Minor |
 
 ### [GitHub Milestones](https://docs.github.com/issues/using-labels-and-milestones-to-track-work/creating-and-editing-milestones-for-issues-and-pull-requests)
 
