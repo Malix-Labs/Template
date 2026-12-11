@@ -84,19 +84,19 @@ The best starting [GitHub project template](https://docs.github.com/issues/plann
 
 #### Sections
 
-| Name        | Emoji | Categories |
-| ----------- | ----- | ---------- |
-| Development | 🧑‍💻     | None       |
-| Usage       | ✔️     | None       |
+| Name | Emoji | Categories |
+| --- | --- | --- |
+| Development | 🧑‍💻 | None |
+| Usage | ✔️ | None |
 
 #### Categories
 
-| Name          | Emoji | Description | Format                | Section |
-| ------------- | ----- | ----------- | --------------------- | ------- |
-| Announcements | 📣     |             | Announcement          | None    |
-| General       | 💬     |             | Open-ended discussion | None    |
-| Questions     | ❔     |             | Question / Answer     | None    |
-| Poll          | 🗳️     |             | Poll                  | None    |
+| Name | Emoji | Description | Format | Section |
+| --- | --- | --- | --- | --- |
+| Announcements | 📣 | | Announcement | None |
+| General | 💬 | | Open-ended discussion | None |
+| Questions | ❔ | | Question / Answer | None |
+| Poll | 🗳️ | | Poll | None |
 
 ### [GitHub Discussion Category Form](https://docs.github.com/discussions/managing-discussions-for-your-community/creating-discussion-category-forms)
 
@@ -124,7 +124,7 @@ GitHub Settings cannot be embeded in a [GitHub repository template](https://docs
 ##### Pull Requests
 
 - Allow merge commits
-  Default commit message: Pull request title
+	Default commit message: Pull request title
 - Allow squash merging
-  Default commit message: Default message
+	Default commit message: Default message
 - Allow rebase merging
