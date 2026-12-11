@@ -1,0 +1,25 @@
+name: "Hestia Cache GC"
+
+on:
+  workflow_run:
+    workflows: ["Build"]
+    types: [completed]
+  schedule:
+    - cron: "0 0 * * 1,4"
+  workflow_dispatch:
+
+concurrency:
+  group: hestia-gc
+  cancel-in-progress: false
+
+permissions:
+  actions: write
+
+jobs:
+  gc:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_branch == github.event.repository.default_branch)
+    uses: Malix-Labs/CIX/.github/workflows/hestia-gc.yml@main
+    secrets: inherit
