@@ -62,16 +62,18 @@
               ];
               settings.configuration = {
                 global = {
+                  # git-hooks.nix passes --config from read-only /nix/store
                   cache = false;
                   disable = [
-                    "MD005"
+                    "MD005" # rumdl counts tabs as 1 char here vs 4 cols in MD007
                     "MD010"
                     "MD013"
                     "MD041"
-                    "MD077"
+                    "MD077" # CommonMark expands tabs to 4 columns
                   ];
                 };
                 MD007 = {
+                  # CommonMark expands tabs to 4 columns (1 tab per nesting level)
                   indent = 4;
                 };
                 MD009 = {
