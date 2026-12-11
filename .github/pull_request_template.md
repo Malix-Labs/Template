@@ -1,27 +1,21 @@
-<!-- **DO NOT WRITE ABOVE** -->
+<!-- **DO NOT WRITE ABOVE**
 
-<!-- **DO NOT DELETE THOSE MARKDOWN COMMENTS** -->
+**DO NOT DELETE THOSE HTML COMMENTS**
 
-<!--
 ## Pull Request Instructions
 
-### Titles
+### Title
 
 Titles should follow the [Conventional Commits](https://www.conventionalcommits.org/) specification _(like Commit Messages, and because Pull Requests titles can be used as Commit Messages too)_
 
-### Drafts
+### State
 
-It is a best practice to open a Draft Pull Request as soon as possible (when the first commit of a new branch has been pushed)
-
-### Linked Related Issues
-
-Unless trivial, each Pull Request marked as Ready for Review should have a linked related issue
+It is a best practice to open a Draft Pull Request as soon as possible (when the first commit of a new branch has been pushed), instead of waiting for it to be fully ready to publishing a Ready for Review Pull Request
 
 ### Topics
 
-Pull Request Comments are dedicated to discussions about its specific implementation;  
-For the conception and general implementation, please use the respective linked related Issues;  
-For anything else, please use Discussions.
+Pull Request Comments are dedicated to discussions about its specific implementation;\
+For its conception and general implementation, please use the Pull Request's respective linked related Issue(s).
 
 ### References
 
@@ -32,15 +26,13 @@ Also see
 - **[`SUPPORT`](</docs/SUPPORT.md>)**
 - **[`CODE_OF_CONDUCT`](</docs/CODE_OF_CONDUCT.md>)**
 -->
-
-## Specific Implementation
-
+## Implementation
 
 
-<!-- Unless trivial, each Pull Request marked as Ready for Review should have a linked related issue -->
-## Linked Related Issues
 
+## Related
+
+<!-- Each Pull Request should have at least one linked related issue (see https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword) -->
 - CLOSES: #
-<!-- - CLOSES: # -->
 
 <!-- **DO NOT WRITE BELOW** -->
