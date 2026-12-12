@@ -122,7 +122,6 @@
             inputsFrom = [ config.pre-commit.devShell ];
             packages = with pkgs; [
               gh
-              gh-actions-lock
             ];
           };
         };
