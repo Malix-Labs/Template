@@ -121,7 +121,10 @@
 
           devShells.default = pkgs.mkShell {
             inputsFrom = [ config.pre-commit.devShell ];
-            packages = [ pkgs.gh ];
+            packages = with pkgs; [
+              gh
+              gh-actions-lock
+            ];
           };
         };
     };
