@@ -51,6 +51,7 @@
               enable = true;
               excludes = [
                 "^flake\\.lock$"
+                "^\\.github/workflows/actions\\.lock$"
                 "^LICENSE\\.md$"
                 "\\.nix$"
               ];
