@@ -50,8 +50,7 @@
             editorconfig-checker = {
               enable = true;
               excludes = [
-                "^flake\\.lock$"
-                "^\\.github/workflows/actions\\.lock$"
+                "\\.lock$"
                 "^LICENSE\\.md$"
                 "\\.nix$"
               ];
