@@ -14,4 +14,4 @@ permissions:
 jobs:
   check:
     uses: Malix-Labs/CIX/.github/workflows/check.yml@main
-    secrets: inherit
+    secrets: inherit # zizmor: ignore[secrets-inherit]
