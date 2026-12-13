@@ -34,21 +34,8 @@
         inputs.template-nix.flakeModules.github-actions
       ];
 
-      perSystem =
-        {
-          config,
-          pkgs,
-          ...
-        }:
-        {
-          templateNix.zizmor.policies."Malix-Labs/*" = "ref-pin";
-
-          devShells.default = pkgs.mkShell {
-            inputsFrom = [ config.pre-commit.devShell ];
-            packages = with pkgs; [
-              gh
-            ];
-          };
-        };
+      perSystem = {
+        templateNix.zizmor.policies."Malix-Labs/*" = "ref-pin";
+      };
     };
 }
