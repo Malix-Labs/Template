@@ -40,6 +40,7 @@
       "inputs": {
         "flake-compat": "flake-compat",
         "nixpkgs": [
+          "template-nix",
           "nixpkgs"
         ]
       },
@@ -73,9 +74,8 @@
     "root": {
       "inputs": {
         "flake-parts": "flake-parts",
-        "git-hooks": "git-hooks",
         "nixpkgs": "nixpkgs",
-        "systems": "systems"
+        "template-nix": "template-nix"
       }
     },
     "systems": {
@@ -90,6 +90,31 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
+        "type": "github"
+      }
+    },
+    "template-nix": {
+      "inputs": {
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "git-hooks": "git-hooks",
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "systems": "systems"
+      },
+      "locked": {
+        "lastModified": 1797188463,
+        "narHash": "sha256-gonV2I0TQ4ma8p3rv1zdm6VNgNkCNEaCRhjJFF0jMpY=",
+        "owner": "Malix-Labs",
+        "repo": "Template-Nix",
+        "rev": "c4df7efcfa89692d11bed9ca18fe8b7cbc7a2ac4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Malix-Labs",
+        "repo": "Template-Nix",
         "type": "github"
       }
     }
