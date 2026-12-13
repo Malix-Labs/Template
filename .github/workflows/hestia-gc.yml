@@ -1,7 +1,7 @@
 name: "Hestia Cache GC"
 
 on:
-  workflow_run:
+  workflow_run: # zizmor: ignore[dangerous-triggers]
     workflows: ["Build"]
     types: [completed]
   schedule:
@@ -14,4 +14,4 @@ permissions:
 jobs:
   gc:
     uses: Malix-Labs/CIX/.github/workflows/hestia-gc.yml@main
-    secrets: inherit
+    secrets: inherit # zizmor: ignore[secrets-inherit]

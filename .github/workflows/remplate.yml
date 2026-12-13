@@ -13,4 +13,4 @@ jobs:
   sync:
     if: ${{ !github.event.repository.is_template }}
     uses: Malix-Labs/remplate/.github/workflows/sync.yml@main
-    secrets: inherit
+    secrets: inherit # zizmor: ignore[secrets-inherit]
