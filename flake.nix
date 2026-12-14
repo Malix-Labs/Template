@@ -33,9 +33,5 @@
         inputs.template-nix.flakeModules.default
         inputs.template-nix.flakeModules.github-actions
       ];
-
-      perSystem = {
-        templateNix.zizmor.policies."Malix-Labs/*" = "ref-pin";
-      };
     };
 }
