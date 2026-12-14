@@ -27,8 +27,8 @@
   };
 
   outputs =
-    inputs@{ flake-parts, ... }:
+    inputs@{ flake-parts, template-nix, ... }:
     flake-parts.lib.mkFlake { inherit inputs; } {
-      imports = [ inputs.template-nix.flakeModules.default ];
+      imports = [ template-nix.flakeModules.default ];
     };
 }
