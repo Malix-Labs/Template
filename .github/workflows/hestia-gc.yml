@@ -8,10 +8,14 @@ on:
     - cron: "0 0 * * 1,4"
   workflow_dispatch:
 
-permissions:
-  actions: write
+concurrency:
+  group: "${{ github.workflow }}-caller"
+
+permissions: {}
 
 jobs:
   gc:
+    permissions:
+      actions: write # arbitre ignore=excessive-permissions
     uses: Malix-Labs/CIX/.github/workflows/hestia-gc.yml@main
     secrets: inherit # zizmor: ignore[secrets-inherit]
