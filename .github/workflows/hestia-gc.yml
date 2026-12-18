@@ -1,15 +1,13 @@
 name: "Hestia Cache GC"
 
-on:
+# Callee (Malix-Labs/CIX) already sets `concurrency: { group: hestia-gc }`.
+on: # arbitre ignore=concurrency-limits
   workflow_run: # zizmor: ignore[dangerous-triggers]
     workflows: ["Build"]
     types: [completed]
   schedule:
     - cron: "0 0 * * 1,4"
   workflow_dispatch:
-
-concurrency:
-  group: "${{ github.workflow }}-caller"
 
 permissions: {}
 
