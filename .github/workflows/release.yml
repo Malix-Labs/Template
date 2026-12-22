@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: "release"
+  group: "release-caller"
   cancel-in-progress: false
 
 permissions: {}
@@ -17,4 +17,3 @@ jobs:
     permissions:
       contents: write
     uses: Malix-Labs/CIX/.github/workflows/release.yml@v0.3.0
-    secrets: inherit
