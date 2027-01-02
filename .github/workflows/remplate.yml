@@ -13,6 +13,6 @@ jobs:
       contents: write
       pull-requests: write
     if: ${{ !github.event.repository.is_template }}
-    uses: Malix-Labs/remplate/.github/workflows/sync.yml@v0.4.0
+    uses: Malix-Labs/remplate/.github/workflows/sync.yml@v0.5.0
     secrets:
       REMPLATE_TOKEN: ${{ secrets.REMPLATE_TOKEN }}
